@@ -1,0 +1,130 @@
+body {
+  background: linear-gradient(to top, #ffde72, #fa7cb0);
+  text-align: center;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: red;
+  font-size: 2.5em;
+  margin-top: 20px;
+  text-shadow: 2px 2px white;
+}
+
+.escena {
+  position: relative;
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.torta {
+  font-size: 6em;
+}
+
+.tortuga {
+  font-size: 3em;
+  margin-left: 20px;
+  animation: mover 3s infinite alternate;
+}
+
+.pollito {
+  font-size: 3em;
+  margin-right: 20px;
+  animation: mover 3s infinite alternate-reverse;
+}
+
+@keyframes mover {
+  from { transform: translateY(0); }
+  to { transform: translateY(-20px); }
+}
+
+.fotos img {
+  width: 200px;
+  border-radius: 20px;
+  margin: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+button {
+  background: red;
+  color: white;
+  font-size: 1.2em;
+  padding: 10px 20px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button:hover {
+  background: darkred;
+}
+
+#carta {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  width: 60%;
+  font-size: 1.2em;
+  color: #333;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.oculto {
+  display: none;
+}
+
+/* Corazones flotando */
+.corazones .heart {
+  position: fixed;
+  bottom: 0;
+  font-size: 2em;
+  animation: flotar linear;
+}
+
+@keyframes flotar {
+  from { transform: translateY(0); }
+  to { transform: translateY(-100vh); }
+}
+
+/* Estrellitas flotando */
+.estrellas .star {
+  position: fixed;
+  bottom: 0;
+  font-size: 1.5em;
+  animation: brillar linear;
+}
+
+@keyframes brillar {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-100vh); opacity: 0; }
+}
+/* Botón a la derecha */
+.boton-derecha {
+  position: fixed;
+  right: 20px;
+  bottom: 50%;
+  transform: translateY(50%);
+  z-index: 5;
+}
+
+.boton-derecha button {
+  background: #ff69b4;
+  color: white;
+  font-size: 1em;
+  padding: 12px 18px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.boton-derecha button:hover {
+  background: #ff1493;
+}
