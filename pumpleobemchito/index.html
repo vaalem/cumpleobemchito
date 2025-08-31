@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz Cumple Mi Amor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎂 FELICES 20 AÑOS MI AMOOOR❤️❤️❤️❤️</h1>
+
+  <!-- Torta y animalitos -->
+  <div class="escena">
+    <div class="tortuga">🐢</div>
+    <div class="torta">🎂</div>
+    <div class="pollito">🐥</div>
+  </div>
+
+  <!-- Fotos -->
+  <div class="fotos">
+    <img src="foto1.jpg" alt="Nosotros 1">
+    <img src="foto2.jpg" alt="Nosotros 2">
+    <img src="foto3.jpg" alt="Nosotros 3">
+  </div>
+
+  <!-- Botón para abrir la carta -->
+<button onclick="mostrarCarta()">💌 Hace click para ver tu cartita 💌</button>
+
+<!-- Carta en pop-up -->
+<div id="carta" class="popup oculto">
+  <div class="popup-contenido">
+    <span class="cerrar" onclick="mostrarCarta()">&times;</span>
+    <h2>💌 Para vos 💌</h2>
+    <p>"No puedo creer lo rápido que pasó el tiempo, parece como si hubiese sido ayer cuando estabamos en el cole riendonos y haciendo boludeces en el salon jakdja, ya 20 años mi amor, todavia no lo creo y me pone tan feliz de estar en este momento tan hermoso e importante de tu vida, de poder celebrarlo con la persona que llena mi corazón de tanta dulzura y cariño, cambiaste mi vida para siempre, mis ojos y mi alma ahora te pertenecen por toda la eternidad💘💘, te felicito muchisimo por todo el esfuerzo que haces cada día que pasa, más encima por haber conseguido un trabajo tan digno como el que tenes, lo lograste porque sos capaz de todo lo que te propongas, ojala pudiese entregarte el universo entero, que jamás te falte nada en la vida y siempre vivas feliz💗💗, te adooro demasiado mi bebe y sabe que estoy demasiado contenta por todos los años que vivimos juntos y los que vamos a vivir, prometo esforzarme mucho asi como lo haces vos todos los dias para poder cumplir nuestros sueños más deseados, quiero ser tu compañera de vida, que esté tanto en las buenas como en las malas, siempre a tu lado y que te apoye en cada decisión que tomes, porque lo más importante en mi mundo es verte contento, que nunca se borre esa sonrisa tan espléndida que tenés, que irradia tanta luz y bondad💝, te quiero demasiado amor mio y te deseo un muy feliz cumpleañooos luz de mi vida, dueño de mi alma, rey de mis sueños, mi razón de amar con tanta locura, mi eterno compañero de vida, mi alma gemela, lo que siempre anhele y se hizo realidad💕</p>
+  </div>
+</div>
+
+
+  <!-- Corazones flotando -->
+  <div class="corazones"></div>
+
+  <!-- Estrellitas flotando -->
+  <div class="estrellas"></div>
+
+  <script>
+    function mostrarCarta() {
+      document.getElementById("carta").classList.toggle("oculto");
+    }
+    function mostrarCarta() {
+    document.getElementById("carta").classList.toggle("oculto");
+  }
+
+    function mostrarIP() {
+    document.getElementById("ipServer").classList.toggle("oculto");
+    }
+    // Animación de corazones
+    const corazones = document.querySelector(".corazones");
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerText = "❤️";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (3 + Math.random() * 2) + "s";
+      corazones.appendChild(heart);
+      setTimeout(() => heart.remove(), 5000);
+    }, 500);
+
+    // Animación de estrellitas
+    const estrellas = document.querySelector(".estrellas");
+    setInterval(() => {
+      const star = document.createElement("div");
+      star.classList.add("star");
+      star.innerText = "✨";
+      star.style.left = Math.random() * 100 + "vw";
+      star.style.animationDuration = (2 + Math.random() * 3) + "s";
+      estrellas.appendChild(star);
+      setTimeout(() => star.remove(), 5000);
+    }, 800);
+  </script>
+  <!-- Botón a la derecha -->
+<div class="boton-derecha">
+  <button onclick="mostrarIP()">hace click aca :3</button>
+</div>
+
+<!-- Cuadro de IP oculto -->
+<div id="ipServer" class="popup oculto">
+  <div class="popup-contenido">
+    <span class="cerrar" onclick="mostrarIP()">&times;</span>
+    <h2>🎮 Sorpresa en minee (Bedrock 1.21) 🎮</h2>
+    <p>💖💖: <b> IP: paramiobemchitoo.aternos.me </b></p>
+    <p><b> Puerto: 41329 </b></p>
+  </div>
+</div>
+</body>
+</html>
